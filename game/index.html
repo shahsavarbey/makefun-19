@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jewelgarden — The Prism Labyrinth</title>
+  <style>
+    body {
+      margin: 0;
+      background: #fff6e5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    canvas {
+      display: block;
+      margin: auto;
+      max-width: 100vw;
+      max-height: 100vh;
+      box-shadow: 0 12px 36px rgba(38, 50, 77, 0.15);
+      border-radius: 12px;
+    }
+    #status {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
